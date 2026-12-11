@@ -1,0 +1,144 @@
+1
+00:00:00,500 --> 00:00:03,351
+Welcome to the FreshFold Laundry system.
+
+2
+00:00:03,401 --> 00:00:10,530
+Customers can schedule laundry pickups online, and staff and administrators can manage every order.
+
+3
+00:00:11,000 --> 00:00:15,652
+First, a new customer creates an account, by entering a full name,
+
+4
+00:00:15,702 --> 00:00:20,425
+a username, an email address, a phone number, and a pickup address.
+
+5
+00:00:30,500 --> 00:00:35,916
+The contact details and pickup address tell the laundry where to collect the clothes,
+
+6
+00:00:35,966 --> 00:00:37,845
+and how to reach the customer.
+
+7
+00:00:58,000 --> 00:01:02,410
+The password needs at least eight characters, with a letter and a number,
+
+8
+00:01:02,460 --> 00:01:05,770
+and it must be confirmed before the customer registers.
+
+9
+00:01:13,000 --> 00:01:16,905
+When everything is filled in, the customer clicks Register.
+
+10
+00:01:24,800 --> 00:01:31,055
+The system confirms that registration was successful, and asks the customer to log in.
+
+11
+00:01:31,500 --> 00:01:37,320
+The customer chooses Customer Login, and signs in with an email address and a password.
+
+12
+00:01:40,000 --> 00:01:44,059
+Inside the customer panel, the customer opens Schedule Pickup,
+
+13
+00:01:44,109 --> 00:01:47,770
+and chooses a pickup date and a preferred delivery date.
+
+14
+00:01:51,000 --> 00:01:55,509
+Next, the pickup address is entered, and the laundry items are added.
+
+15
+00:01:55,559 --> 00:02:01,654
+For each item, the quantity is entered, and the unit price and subtotal appear automatically.
+
+16
+00:02:02,000 --> 00:02:09,370
+More items can be added from the list, which shows each item with its price in Rwandan francs.
+
+17
+00:02:11,000 --> 00:02:17,609
+After submitting, the customer sees the order details: the dates, the address, the items and the total.
+
+18
+00:02:17,659 --> 00:02:20,325
+The order is waiting for staff assignment.
+
+19
+00:02:23,000 --> 00:02:28,090
+Next, we switch to the staff side, using the Admin and Staff login page.
+
+20
+00:02:30,000 --> 00:02:33,825
+A staff member signs in with an email address and a password.
+
+21
+00:02:37,000 --> 00:02:41,088
+The staff panel shows the orders assigned to this staff member.
+
+22
+00:02:41,138 --> 00:02:43,650
+Order number three is out for delivery.
+
+23
+00:02:44,500 --> 00:02:48,935
+When the delivery is complete, the staff member clicks Confirm Delivery,
+
+24
+00:02:48,985 --> 00:02:51,240
+and the order is marked as Delivered.
+
+25
+00:02:52,500 --> 00:02:55,705
+A delivered order has no further actions available.
+
+26
+00:03:01,000 --> 00:03:07,740
+After logging out, we sign in as the administrator, using the same Admin and Staff login page.
+
+27
+00:03:18,000 --> 00:03:22,198
+The administrator dashboard lists all orders, with the customer,
+
+28
+00:03:22,248 --> 00:03:26,380
+the assigned staff member, the dates, the total and the status.
+
+29
+00:03:26,430 --> 00:03:29,300
+Each order can be viewed, edited or deleted.
+
+30
+00:03:30,500 --> 00:03:37,328
+Opening order number thirteen, the administrator can assign a staff member and update the order status.
+
+31
+00:03:37,378 --> 00:03:40,667
+The system shows a confirmation after each change.
+
+32
+00:03:41,000 --> 00:03:44,410
+The administrator can also edit customer details,
+
+33
+00:03:44,460 --> 00:03:48,647
+such as the name, username, email, phone number and address.
+
+34
+00:03:49,000 --> 00:03:54,407
+Finally, the User Accounts page lists the administrators, staff and customers,
+
+35
+00:03:54,457 --> 00:03:58,324
+with search, a role filter, and edit and delete options.
+
+36
+00:03:58,374 --> 00:03:59,933
+Thank you for watching.
+
